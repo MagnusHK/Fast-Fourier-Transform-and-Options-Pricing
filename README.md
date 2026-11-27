@@ -51,7 +51,7 @@ $$
 where the coefficients are obtained from the characteristic function:
 
 $$
-A_n=\frac{2}{b-a}\,\operatorname{Re}\left[
+A_n=\frac{2}{b-a}\,\mathrm{Re}\left[
 \phi\left(\frac{n\pi}{b-a}\right)e^{-iu a}
 \right].
 $$
