@@ -1,0 +1,9 @@
+{
+    "r.lsp.promptToInstall": false,
+    "chat.tools.terminal.autoApprove": {
+        "/^python -c \"import json; p=r'CallPutFFTMethod\\.ipynb'; n=json\\.load\\(open\\(p,encoding='utf-8'\\)\\); print\\('nbformat',n\\['nbformat'\\],n\\['nbformat_minor'\\]\\); print\\('cells',len\\(n\\['cells'\\]\\)\\); \\[print\\(i,c\\['cell_type'\\],len\\(c\\.get\\('source',\\[\\]\\)\\),c\\['source'\\]\\[0\\]\\[:100\\]\\.strip\\(\\)\\.replace\\(chr\\(10\\),' '\\) if c\\.get\\('source'\\) else ''\\) for i,c in enumerate\\(n\\['cells'\\]\\)\\]\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
